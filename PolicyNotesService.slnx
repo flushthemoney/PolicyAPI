@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="PolicyNotesService.API/PolicyNotesService.API.csproj" />
+  <Project Path="PolicyNotesService.Core/PolicyNotesService.Core.csproj" />
+  <Project Path="PolicyNotesService.Infrastructure/PolicyNotesService.Infrastructure.csproj" />
+  <Project Path="PolicyNotesService.IntegrationTests/PolicyNotesService.IntegrationTests.csproj" />
+  <Project Path="PolicyNotesService.UnitTests/PolicyNotesService.UnitTests.csproj" />
+</Solution>
